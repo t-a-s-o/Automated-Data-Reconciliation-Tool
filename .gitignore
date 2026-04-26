@@ -67,3 +67,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Sensitive Data
+sample_data/bank_statement.csv
+sample_data/sales.report.csv
+discrepancy_report.csv
