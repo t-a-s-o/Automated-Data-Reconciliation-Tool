@@ -1,0 +1,9 @@
+transaction_id,date,customer,amount
+TX1001,2026-04-01,Northwind Traders,250.00
+TX1002,2026-04-01,Contoso Ltd,"1,199.99"
+TX1003,2026-04-02,Fabrikam Inc,89.50
+TX1004,2026-04-02,Adventure Works,430.00
+TX1005,2026-04-03,Tailspin Toys,15.25
+TX1006,2026-04-03,Northwind Traders,610.00
+TX1007,2026-04-04,Contoso Ltd,abc
+TX1003,2026-04-04,Fabrikam Inc,89.50
